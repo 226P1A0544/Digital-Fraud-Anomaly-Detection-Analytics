@@ -1,0 +1,62 @@
+{
+  "total_rows": 300000,
+  "fraud_count": 1138,
+  "fraud_rate_pct": 0.379,
+  "fraud_amount": 657550617.65,
+  "scored_rows": 129730,
+  "high_risk_rows": 523,
+  "high_risk_pct_of_scored": 0.4,
+  "high_risk_fraud_caught": 449,
+  "pct_of_fraud_money_in_high_risk": 71.9,
+  "metrics": [
+    {
+      "method": "Old rule (is_flagged_fraud)",
+      "flagged": 29,
+      "precision": 0.31,
+      "recall": 0.008,
+      "f1": 0.015
+    },
+    {
+      "method": "z-score > 3 on amount",
+      "flagged": 2321,
+      "precision": 0.102,
+      "recall": 0.207,
+      "f1": 0.136
+    },
+    {
+      "method": "IQR amount outlier",
+      "flagged": 10391,
+      "precision": 0.051,
+      "recall": 0.469,
+      "f1": 0.093
+    },
+    {
+      "method": "Isolation Forest alone",
+      "flagged": 2595,
+      "precision": 0.183,
+      "recall": 0.417,
+      "f1": 0.254
+    },
+    {
+      "method": "Account emptied rule",
+      "flagged": 2430,
+      "precision": 0.376,
+      "recall": 0.803,
+      "f1": 0.512
+    },
+    {
+      "method": "Combined: Medium + High",
+      "flagged": 2684,
+      "precision": 0.348,
+      "recall": 0.82,
+      "f1": 0.488
+    },
+    {
+      "method": "Combined: High only",
+      "flagged": 523,
+      "precision": 0.859,
+      "recall": 0.395,
+      "f1": 0.541
+    }
+  ]
+}

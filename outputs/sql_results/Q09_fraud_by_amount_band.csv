@@ -1,0 +1,5 @@
+amount_band,total_txns,fraud_txns,fraud_rate_pct
+1. below 10K,2449,15,0.612
+2. 10K to 100K,69719,169,0.242
+3. 100K to 500K,51532,526,1.021
+4. above 500K,6030,428,7.098

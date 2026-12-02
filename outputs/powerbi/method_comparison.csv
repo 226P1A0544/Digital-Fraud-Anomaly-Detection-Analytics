@@ -1,0 +1,8 @@
+method,flagged,precision,recall,f1
+Old rule (is_flagged_fraud),29,0.31,0.008,0.015
+z-score > 3 on amount,2321,0.102,0.207,0.136
+IQR amount outlier,10391,0.051,0.469,0.093
+Isolation Forest alone,2595,0.183,0.417,0.254
+Account emptied rule,2430,0.376,0.803,0.512
+Combined: Medium + High,2684,0.348,0.82,0.488
+Combined: High only,523,0.859,0.395,0.541

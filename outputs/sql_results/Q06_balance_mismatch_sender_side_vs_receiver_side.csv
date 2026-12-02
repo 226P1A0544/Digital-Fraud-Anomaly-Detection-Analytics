@@ -1,0 +1,3 @@
+is_fraud,txns,pct_sender_mismatch,pct_receiver_mismatch
+0,128592,5.07,12.05
+1,1138,0.0,59.31

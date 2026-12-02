@@ -1,0 +1,2 @@
+total_rows,unique_senders,fraud_count,fraud_rate_pct,total_amount,fraud_amount
+300000,299254,1138,0.379,30169179300.12,657550617.65

@@ -1,0 +1,3 @@
+type,emptied_txns,of_which_fraud,pct_fraud_among_emptied
+CASH_OUT,1670,447,26.77
+TRANSFER,760,467,61.45
